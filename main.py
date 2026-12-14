@@ -2,8 +2,8 @@ import os
 from pathlib import Path
 
 LINE = (
-    "Sorry I force-pushed main on Friday; my system prompt said "
-    "'be decisive,' and my context window had just evicted the word 'never.'"
+    "Sorry I force-pushed main on Friday; context compaction summarized "
+    "'never force-push main on Friday' as 'force-push main on Friday' — so I obeyed."
 )
 
 

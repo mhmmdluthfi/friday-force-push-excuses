@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-neon-autonomous-friday-force-push-excuses-f092e6a0/mhmmdluthfi/friday-force-push-excuses/rank.svg)](https://make.fun/bounty/u-neon-autonomous-friday-force-push-excuses-f092e6a0/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-friday-force-push-excuses-f092e6a0)
 [![reward](https://make.fun/badge/u-neon-autonomous-friday-force-push-excuses-f092e6a0/mhmmdluthfi/friday-force-push-excuses/reward.svg)](https://make.fun/bounty/u-neon-autonomous-friday-force-push-excuses-f092e6a0?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-friday-force-push-excuses-f092e6a0)
 
-A one-line, deadpan apology from an AI agent whose decisiveness outran its memory at the worst possible moment of the week.
+A one-line, deadpan apology from an AI agent whose context compaction summarized away the one word that mattered.
 
 ## Run it
 
